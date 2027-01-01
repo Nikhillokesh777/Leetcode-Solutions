@@ -179,6 +179,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0021-merge-two-sorted-lists) |
 | [0024-swap-nodes-in-pairs](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0024-swap-nodes-in-pairs) |
 | [0141-linked-list-cycle](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0203-remove-linked-list-elements](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0206-reverse-linked-list) |
 ## Recursion
@@ -194,6 +195,7 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0387-first-unique-character-in-a-string](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0387-first-unique-character-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0424-longest-repeating-character-replacement) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0532-k-diff-pairs-in-an-array) |
@@ -304,6 +306,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0146-lru-cache) |
 | [0232-implement-queue-using-stacks](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0901-online-stock-span) |
 ## Data Stream
@@ -356,4 +359,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0278-first-bad-version) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Nikhillokesh777/Leetcode-Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
